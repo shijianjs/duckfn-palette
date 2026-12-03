@@ -271,7 +271,7 @@ dependencies = [
 
 [[package]]
 name = "duckfn_palette"
-version = "0.1.1"
+version = "0.1.2-dev.0"
 dependencies = [
  "colorous",
  "csscolorparser",
