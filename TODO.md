@@ -22,7 +22,7 @@ palette 全部对外能力 → SQL，函数前缀 `plt_`。完成一项勾一项
 
 剩下的都是发版动作，不是功能缺口：
 
-- [ ] 发版：`Cargo.toml` 已是 `0.1.0` 且没有 tag，直接 `just release_tag 0.1.0` → 等 CI 出 Release，
+- [ ] 发版：`Cargo.toml` 已是 `0.1.1` 且没有 tag，直接 `just release_tag 0.1.1` → 等 CI 出 Release，
       再 `just release_dev 0.1.1-dev.0`
 - [ ] 发版后把 `community-extension/description.yml` 的 `repo.ref` 换成发布提交的 SHA，再向
       duckdb/community-extensions 提 PR

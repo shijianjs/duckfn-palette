@@ -1,7 +1,7 @@
 extension:
   name: duckfn_palette
   description: SQL functions wrapping the Rust palette, csscolorparser and colorous color crates — 44 color spaces, conversion, blending, contrast, CSS, CAM16
-  version: 0.1.0
+  version: 0.1.1
   language: Rust
   build: cargo
   license: MIT
